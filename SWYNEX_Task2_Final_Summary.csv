@@ -1,0 +1,14 @@
+Parameter,Result
+Organism,Escherichia coli
+Strain,K-12 MG1655
+Genome Length (bp),4641652
+Adenine (A),1142742
+Thymine (T),1141382
+Guanine (G),1177437
+Cytosine (C),1180091
+GC Content (%),50.79
+AT Content (%),49.21
+Valid DNA Bases,4641652
+Ambiguous N Bases,0
+Unexpected Characters,0
+Sequence Quality,CLEAN
